@@ -36,6 +36,7 @@ import { InspectorPanel, type CodeSdk } from "./Inspector";
 import { ByokKeyButton } from "./ByokConnect";
 import { McpDialog, serverName } from "./McpDialog";
 import { TargetPicker, type OptionGroup } from "./Pickers";
+import { BasaltStatusChip } from "./BasaltStatusChip";
 import { TOOLSET_PREFIX, withEndpoint, withReachableMcp } from "./playgroundSettings";
 import { SettingsPopover } from "./SettingsPopover";
 import {
@@ -420,6 +421,7 @@ export function PlaygroundChat({
       <div className="flex min-h-0 min-w-0 flex-1 flex-col">
         <div className="flex h-12 shrink-0 items-center gap-2 border-b border-border px-4">
           <span className="text-xs text-muted-foreground tabular-nums">{conversationSummary(messages, t)}</span>
+          <BasaltStatusChip />
           <span className="ml-auto flex items-center gap-2">
             {!isWide && (
               <Button variant="outline" size="sm" onClick={() => setSheetOpen(true)}>

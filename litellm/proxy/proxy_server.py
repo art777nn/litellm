@@ -1060,6 +1060,7 @@ from litellm.proxy.pass_through_endpoints.pass_through_endpoints import (
 )
 from litellm.proxy.prometheus_cleanup import mark_dead_workers, mark_worker_exit
 from litellm.proxy.public_endpoints import router as public_endpoints_router
+from litellm.proxy.basalt_status_endpoints import router as basalt_status_router  # fork: Basalt engine status
 from litellm.proxy.public_endpoints.public_v1 import router as public_v1_router
 from litellm.proxy.rag_endpoints.endpoints import router as rag_router
 from litellm.proxy.rerank_endpoints.endpoints import router as rerank_router
@@ -23749,6 +23750,7 @@ app.include_router(public_v1_router)
 app.include_router(rerank_router)
 app.include_router(ocr_router)
 app.include_router(rag_router)
+app.include_router(basalt_status_router)  # fork: Basalt engine status
 app.include_router(video_router)
 app.include_router(container_router)
 app.include_router(search_router)

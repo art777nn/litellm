@@ -10628,6 +10628,13 @@
           "images": "Add images to edit",
           "audio": "Attach an audio file"
         }
+      },
+      "basalt": {
+        "loaded": "{{model}} loaded",
+        "loading": "Loading {{model}}…",
+        "loadingGeneric": "Loading model…",
+        "unloaded": "Basalt: no model loaded",
+        "tooltip": "Model currently loaded in the Basalt engine"
       }
     },
     "compliance": {
