@@ -3,6 +3,7 @@ import { Send, Square } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
+import { BasaltStatusChip } from "@/app/(dashboard)/playground/components/chat/BasaltStatusChip";
 import "./moyai-chat.css";
 
 interface MoyaiChatComposerProps {
@@ -75,6 +76,7 @@ export default function MoyaiChatComposer({
         <div className="moyai-chat-home-composer-tools">{tools}</div>
         <div className="moyai-chat-send-actions">
           {modelPicker}
+          <BasaltStatusChip />
           {!inConversation && sendButton}
         </div>
       </div>
